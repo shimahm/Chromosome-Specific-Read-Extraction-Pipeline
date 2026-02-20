@@ -63,7 +63,7 @@ zcat R9_reads_R2.fastq.gz | echo $((`wc -l`/4))
 
 ---
 
-# 🌼 Part 2 — Extracting Reads Mapping to *B. napus* Chromosome C09
+# 🌿 Part 2 — Extracting Reads Mapping to *B. napus* Chromosome C09
 
 ## 📌 1. Set Inputs
 
